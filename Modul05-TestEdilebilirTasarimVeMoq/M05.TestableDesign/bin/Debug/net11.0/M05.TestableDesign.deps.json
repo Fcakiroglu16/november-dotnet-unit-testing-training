@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M05.TestableDesign/1.0.0": {
+        "runtime": {
+          "M05.TestableDesign.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M05.TestableDesign/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

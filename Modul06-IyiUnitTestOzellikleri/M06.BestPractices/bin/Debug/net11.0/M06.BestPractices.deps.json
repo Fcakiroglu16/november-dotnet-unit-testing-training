@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M06.BestPractices/1.0.0": {
+        "runtime": {
+          "M06.BestPractices.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M06.BestPractices/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/bin/Debug/net11.0/M04.TestDoubles.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/bin/Debug/net11.0/M04.TestDoubles.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/bin/Debug/net11.0/M04.TestDoubles.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.TestDoubles.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.TestDoubles.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.TestDoubles.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.TestDoubles.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.TestDoubles.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/refint/M04.TestDoubles.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.TestDoubles.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/ref/M04.TestDoubles.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul04-TestDoubleTurleri/M04.TestDoubles/obj/Debug/net11.0/M04.Test.4B69BDD8.Up2Date

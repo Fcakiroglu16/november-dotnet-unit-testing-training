@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!-- Npgsql EF Core 11 sağlayıcısı henüz RC; kararlı olunca aşağıdaki VersionOverride'ları silin. -->
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" VersionOverride="10.0.15" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" VersionOverride="10.0.15">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
+    <!-- MSB3277 sürüm çakışmasını önlemek için Relational sürümü hizalanır. -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" VersionOverride="10.0.15" />
+    <PackageReference Include="StackExchange.Redis" />
+    <PackageReference Include="RabbitMQ.Client" />
+    <PackageReference Include="Confluent.Kafka" />
+  </ItemGroup>
+
+</Project>

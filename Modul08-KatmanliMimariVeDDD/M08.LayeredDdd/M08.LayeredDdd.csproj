@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+  </PropertyGroup>
+
+  <!-- IServiceCollection .NET 11'den itibaren framework'ün parçasıdır; ayrı paket gerekmez (NU1510). -->
+
+</Project>

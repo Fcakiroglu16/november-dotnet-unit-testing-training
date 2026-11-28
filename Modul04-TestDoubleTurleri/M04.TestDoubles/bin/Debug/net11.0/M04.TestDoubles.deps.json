@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M04.TestDoubles/1.0.0": {
+        "runtime": {
+          "M04.TestDoubles.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M04.TestDoubles/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

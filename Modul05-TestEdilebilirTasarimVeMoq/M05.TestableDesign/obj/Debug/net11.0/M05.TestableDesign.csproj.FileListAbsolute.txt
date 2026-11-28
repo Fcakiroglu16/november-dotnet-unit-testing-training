@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/bin/Debug/net11.0/M05.TestableDesign.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/bin/Debug/net11.0/M05.TestableDesign.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/bin/Debug/net11.0/M05.TestableDesign.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.TestableDesign.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.TestableDesign.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.TestableDesign.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.TestableDesign.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.TestableDesign.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/refint/M05.TestableDesign.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.TestableDesign.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/ref/M05.TestableDesign.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul05-TestEdilebilirTasarimVeMoq/M05.TestableDesign/obj/Debug/net11.0/M05.Test.B121CE6E.Up2Date

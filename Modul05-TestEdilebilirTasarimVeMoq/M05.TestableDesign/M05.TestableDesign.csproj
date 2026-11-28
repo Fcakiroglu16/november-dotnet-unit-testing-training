@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- ILogger<T> .NET 11'den itibaren framework'ün parçasıdır; ayrı paket gerekmez (NU1510). -->
+
+</Project>

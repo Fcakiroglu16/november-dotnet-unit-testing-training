@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/bin/Debug/net11.0/M08.LayeredDdd.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/bin/Debug/net11.0/M08.LayeredDdd.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/bin/Debug/net11.0/M08.LayeredDdd.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.LayeredDdd.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.LayeredDdd.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.LayeredDdd.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.LayeredDdd.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.LayeredDdd.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/refint/M08.LayeredDdd.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.LayeredDdd.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/ref/M08.LayeredDdd.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul08-KatmanliMimariVeDDD/M08.LayeredDdd/obj/Debug/net11.0/M08.Laye.9D29DE4B.Up2Date

@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/bin/Debug/net11.0/M06.BestPractices.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/bin/Debug/net11.0/M06.BestPractices.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/bin/Debug/net11.0/M06.BestPractices.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.BestPractices.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.BestPractices.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.BestPractices.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.BestPractices.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.BestPractices.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/refint/M06.BestPractices.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.BestPractices.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/ref/M06.BestPractices.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul06-IyiUnitTestOzellikleri/M06.BestPractices/obj/Debug/net11.0/M06.Best.B580A056.Up2Date

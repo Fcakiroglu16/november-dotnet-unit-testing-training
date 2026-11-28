@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M08.LayeredDdd/1.0.0": {
+        "runtime": {
+          "M08.LayeredDdd.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M08.LayeredDdd/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

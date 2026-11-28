@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M03.DataDriven/1.0.0": {
+        "runtime": {
+          "M03.DataDriven.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M03.DataDriven/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

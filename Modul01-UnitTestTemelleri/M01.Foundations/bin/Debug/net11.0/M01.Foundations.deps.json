@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M01.Foundations/1.0.0": {
+        "runtime": {
+          "M01.Foundations.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M01.Foundations/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

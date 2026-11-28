@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "M02.XUnitBasics/1.0.0": {
+        "runtime": {
+          "M02.XUnitBasics.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "M02.XUnitBasics/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

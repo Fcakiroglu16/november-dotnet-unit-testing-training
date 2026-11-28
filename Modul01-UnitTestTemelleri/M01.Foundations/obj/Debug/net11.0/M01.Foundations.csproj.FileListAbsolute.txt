@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/bin/Debug/net11.0/M01.Foundations.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/bin/Debug/net11.0/M01.Foundations.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/bin/Debug/net11.0/M01.Foundations.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foundations.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foundations.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foundations.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foundations.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foundations.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/refint/M01.Foundations.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foundations.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/ref/M01.Foundations.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul01-UnitTestTemelleri/M01.Foundations/obj/Debug/net11.0/M01.Foun.B29454AA.Up2Date

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vFIPe86k9jE=",
+  "success": true,
+  "projectFilePath": "/Users/fcakiroglu/UnitTestLessonStarter/Modul07-AspNetCoreMvcVeApi/M07.WebApp/M07.WebApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/fcakiroglu/.nuget/packages/fluentvalidation/12.2.0/fluentvalidation.12.2.0.nupkg.sha512"
+  ],
+  "logs": []
+}

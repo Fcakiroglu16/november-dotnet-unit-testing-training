@@ -1,0 +1,35 @@
+namespace M01.Foundations.Domain;
+
+public sealed class Cart
+{
+    private readonly List<CartLine> _lines = [];
+
+    public IReadOnlyList<CartLine> Lines => _lines;
+
+    /// <summary>Aynı ürün kodu tekrar eklenirse adetler birleşir.</summary>
+    public void Add(CartLine line)
+    {
+        ArgumentNullException.ThrowIfNull(line);
+
+        if (line.Quantity <= 0)
+        {
+            throw new ArgumentOutOfRangeException(
+                nameof(line), line.Quantity, "Adet en az 1 olmalıdır.");
+        }
+
+        var existingIndex = _lines.FindIndex(x => x.ProductCode == line.ProductCode);
+        if (existingIndex >= 0)
+        {
+            var existing = _lines[existingIndex];
+            _lines[existingIndex] = existing with { Quantity = existing.Quantity + line.Quantity };
+            return;
+        }
+
+        _lines.Add(line);
+    }
+
+    public decimal Subtotal() => _lines.Sum(x => x.LineTotal);
+
+    /// <summary>İndirim düşülmüş ödenecek tutar.</summary>
+    public decimal Total() => Subtotal() - DiscountPolicy.CalculateDiscount(Subtotal());
+}

@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/bin/Debug/net11.0/M03.DataDriven.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/bin/Debug/net11.0/M03.DataDriven.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/bin/Debug/net11.0/M03.DataDriven.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.DataDriven.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.DataDriven.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.DataDriven.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.DataDriven.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.DataDriven.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/refint/M03.DataDriven.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.DataDriven.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/ref/M03.DataDriven.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul03-TheoryVeVeriOdakliTestler/M03.DataDriven/obj/Debug/net11.0/M03.Data.B6C30DB0.Up2Date

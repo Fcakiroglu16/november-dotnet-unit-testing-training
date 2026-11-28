@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "a36AP/ffjHs=",
+  "success": true,
+  "projectFilePath": "/Users/fcakiroglu/UnitTestLessonStarter/Modul09-IntegrationTesting/M09.IntegrationApi/M09.IntegrationApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/fcakiroglu/.nuget/packages/microsoft.data.sqlite.core/11.0.0/microsoft.data.sqlite.core.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.entityframeworkcore/11.0.0/microsoft.entityframeworkcore.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.entityframeworkcore.abstractions/11.0.0/microsoft.entityframeworkcore.abstractions.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.entityframeworkcore.analyzers/11.0.0/microsoft.entityframeworkcore.analyzers.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.entityframeworkcore.relational/11.0.0/microsoft.entityframeworkcore.relational.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.entityframeworkcore.sqlite/11.0.0/microsoft.entityframeworkcore.sqlite.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.entityframeworkcore.sqlite.core/11.0.0/microsoft.entityframeworkcore.sqlite.core.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/microsoft.extensions.dependencymodel/11.0.0/microsoft.extensions.dependencymodel.11.0.0.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/sqlite/3.53.4/sqlite.3.53.4.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/sqlitepclraw.bundle_e_sqlite3/3.0.5/sqlitepclraw.bundle_e_sqlite3.3.0.5.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/sqlitepclraw.config.e_sqlite3/3.0.5/sqlitepclraw.config.e_sqlite3.3.0.5.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/sqlitepclraw.core/3.0.5/sqlitepclraw.core.3.0.5.nupkg.sha512",
+    "/Users/fcakiroglu/.nuget/packages/sqlitepclraw.provider.e_sqlite3/3.0.5/sqlitepclraw.provider.e_sqlite3.3.0.5.nupkg.sha512"
+  ],
+  "logs": []
+}

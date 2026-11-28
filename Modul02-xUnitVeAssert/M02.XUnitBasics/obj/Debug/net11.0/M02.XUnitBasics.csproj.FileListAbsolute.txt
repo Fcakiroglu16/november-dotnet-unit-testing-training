@@ -1,0 +1,12 @@
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/bin/Debug/net11.0/M02.XUnitBasics.deps.json
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/bin/Debug/net11.0/M02.XUnitBasics.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/bin/Debug/net11.0/M02.XUnitBasics.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUnitBasics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUnitBasics.AssemblyInfoInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUnitBasics.AssemblyInfo.cs
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUnitBasics.csproj.CoreCompileInputs.cache
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUnitBasics.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/refint/M02.XUnitBasics.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUnitBasics.pdb
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/ref/M02.XUnitBasics.dll
+/Users/fcakiroglu/UnitTestLessonStarter/Modul02-xUnitVeAssert/M02.XUnitBasics/obj/Debug/net11.0/M02.XUni.13B3089E.Up2Date
